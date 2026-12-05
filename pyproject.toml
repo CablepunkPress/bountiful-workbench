@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bountiful-workbench"
+dynamic = ["version"]
+description = "The workbench for Bountiful agents"
+requires-python = ">=3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[tool.pyright]
+pythonVersion = "3.14"
+typeCheckingMode = "standard"
+
+[tool.setuptools.dynamic]
+version = {attr = "bountiful_workbench.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["bountiful_workbench*"]
